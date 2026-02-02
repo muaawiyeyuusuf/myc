@@ -1,0 +1,29 @@
+Project Title: Simple Pomodoro Timer
+Student Name: [Your Name]
+Student ID: [Your ID]
+
+Problem Statement:
+Students and professionals often struggle with time management and maintaining focus. The Pomodoro technique helps by breaking work into intervals (typically 25 minutes) separated by short breaks. This project provides a digital tool to facilitate this technique.
+
+Features:
+1.  **Configurable Timer**: Users can set custom durations for work and break intervals.
+2.  **Visual Timer Display**: Shows remaining time clearly (MM:SS).
+3.  **Controls**: Start, Pause, and Reset functionality.
+4.  **Auto-Switching**: Automatically alerts the user when a session ends and switches modes (Work <-> Break).
+5.  **Notifications**: Plays a sound (beep) and shows an alert when time is up.
+6.  **Productivity Stats**: Tracks the total number of work sessions completed using LocalStorage (data persists even if you close the browser).
+7.  **Responsive Design**: Works on Desktop, Tablet, and Mobile.
+
+Technologies Used:
+*   **HTML5**: For the structure of the web page.
+*   **CSS3**: For styling and responsive layout (Flexbox).
+*   **JavaScript (Pure)**: For timer logic, DOM manipulation, Event handling, and LocalStorage.
+
+How to use the system:
+1.  Open `index.html` in any modern web browser.
+2.  By default, the timer is set to 25 minutes (Work).
+3.  Click "Start" to begin the countdown.
+4.  You can "Pause" or "Reset" at any time.
+5.  To change durations, enter minutes in the Settings input boxes and click "Apply Settings".
+6.  When the timer hits 00:00, you will hear a beep and see an alert.
+7.  Click the "Stats" tab in the header to view your total completed sessions.

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Focus | Timer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Pomofocus.</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="timer.html" class="active">Timer</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="guide.html">Guide</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="glass-card timer-container" id="timer-section">
+            <h2 id="mode-text">Work Time</h2>
+            <div id="timer-display">25:00</div>
+
+            <div class="controls">
+                <button id="start-btn" class="btn btn-primary">Start</button>
+                <button id="pause-btn" class="btn btn-secondary" disabled>Pause</button>
+                <button id="reset-btn" class="btn btn-danger">Reset</button>
+            </div>
+
+            <div class="settings-panel">
+                <h3>Timer Settings</h3>
+                <div class="input-row">
+                    <div class="input-group">
+                        <label>Work (min)</label>
+                        <input type="number" id="work-min" value="25" min="1">
+                    </div>
+                    <div class="input-group">
+                        <label>Break (min)</label>
+                        <input type="number" id="break-min" value="5" min="1">
+                    </div>
+                    <div class="input-group">
+                        <label>Sound</label>
+                        <select id="sound-select">
+                            <option value="beep">Beep</option>
+                            <option value="alarm">Alarm</option>
+                            <option value="bell">Soft Bell</option>
+                        </select>
+                    </div>
+                </div>
+                <button id="apply-btn" class="btn btn-primary">Apply Settings</button>
+            </div>
+        </section>
+
+        <section class="glass-card">
+            <h3>Your Stats</h3>
+            <p>Total Sessions Completed: <span id="session-count"
+                    style="font-weight:bold; color:var(--primary); font-size:1.5rem;">0</span></p>
+            <br>
+            <button id="clear-stats-btn" class="btn btn-danger" style="font-size:0.8rem; padding:8px 16px;">Clear
+                Stats</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Pomodoro Project.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
